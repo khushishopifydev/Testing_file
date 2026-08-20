@@ -1,165 +1,1144 @@
-<div class=" overflow-hidden grid grid-cols-3  grid-rows-1  gap-9.75">
+<!DOCTYPE html>
+<html lang="en">
 
-    <!-- card1 -->
-    <div class="flex flex-row  bg-[#FFF1D7] border border-[#000B8C] rounded-[30px] p-7.5 justify-center gap-7.5 ">
-        <div class="bg-[#000B8C] h-auto w-62.5 rounded-[30px] pt-35 px-3.5 pl-3.5">
-            <img src="./assets/Untitled design (37) 1.svg" alt="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./src/output.css">
+
+    <title>Customer Reviews Slider</title>
+</head>
+
+<body>
+
+    <section class="slider w-full overflow-hidden bg-[linear-gradient(180deg,#FCAF26_0%,#FFFFFF_100%)]">
+
+        <div class="w-full max-w-[1440px] mx-auto px-3 sm:px-4 md:px-6 lg:px-8 xl:px-0">
+
+            <div class="pt-10 sm:pt-12 md:pt-14 lg:pt-16 xl:pt-17.5 pb-10 sm:pb-12 md:pb-14 lg:pb-16 xl:pb-[51.25px]">
+
+                <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                    <div class="flex justify-center">
+
+                        <h2
+                            class="text-center text-[30px] sm:text-[34px] md:text-[38px] lg:text-[44px] xl:text-[52px] leading-none tracking-[-1%] text-[#000B8C] font-bold">
+                            Customer Reviews
+                        </h2>
+
+                    </div>
+
+
+                    <!-- SLIDER  -->
+
+                    <div class="relative w-full">
+
+                        <!-- VIEWPORT -->
+
+                        <div id="reviews-viewport" class="w-full overflow-visible">
+
+                            <!-- TRACK -->
+
+                            <div id="reviews-track" class="flex gap-5 sm:gap-6 md:gap-7 lg:gap-8 xl:gap-9.75">
+
+
+
+                                <!-- CARD 1 -->
+
+
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/Untitled design (37) 1.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <!-- REVIEW -->
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <!-- STARS -->
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <!-- TITLE -->
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Fun & Active
+                                                </h3>
+
+
+                                                <!-- DESCRIPTION -->
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “Such a fun and engaging toy for kids.
+                                                    The quality feels premium, and it keeps
+                                                    children active and entertained for hours.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <!-- USER -->
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Daniel Brooks
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- VERIFIED -->
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- CARD 2 -->
+
+
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/image 23.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Creative Playtime
+                                                </h3>
+
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “The tennis toy set is lightweight, colorful, and perfect for indoor
+                                                    and outdoor play. Great for improving coordination
+                                                    while having fun.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Emily Carter
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                                <!-- CARD 3 -->
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/Untitled design (37) 1.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <!-- REVIEW -->
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <!-- STARS -->
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <!-- TITLE -->
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Fun & Active
+                                                </h3>
+
+
+                                                <!-- DESCRIPTION -->
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “Such a fun and engaging toy for kids.
+                                                    The quality feels premium, and it keeps
+                                                    children active and entertained for hours.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <!-- USER -->
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Daniel Brooks
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- VERIFIED -->
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- card 3 end  loop will start -->
+
+                                <!-- CARD 1 -->
+
+
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/Untitled design (37) 1.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <!-- REVIEW -->
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <!-- STARS -->
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <!-- TITLE -->
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Fun & Active
+                                                </h3>
+
+
+                                                <!-- DESCRIPTION -->
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “Such a fun and engaging toy for kids.
+                                                    The quality feels premium, and it keeps
+                                                    children active and entertained for hours.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <!-- USER -->
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Daniel Brooks
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- VERIFIED -->
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- CARD 2 -->
+
+
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/image 23.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Creative Playtime
+                                                </h3>
+
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “The tennis toy set is lightweight, colorful, and perfect for indoor
+                                                    and outdoor play. Great for improving coordination
+                                                    while having fun.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Emily Carter
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                                <!-- CARD 3 -->
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/Untitled design (37) 1.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <!-- REVIEW -->
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <!-- STARS -->
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <!-- TITLE -->
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Fun & Active
+                                                </h3>
+
+
+                                                <!-- DESCRIPTION -->
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “Such a fun and engaging toy for kids.
+                                                    The quality feels premium, and it keeps
+                                                    children active and entertained for hours.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <!-- USER -->
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Daniel Brooks
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- VERIFIED -->
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- loop3  -->
+
+                                <!-- CARD 1 -->
+
+
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/Untitled design (37) 1.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <!-- REVIEW -->
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <!-- STARS -->
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <!-- TITLE -->
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Fun & Active
+                                                </h3>
+
+
+                                                <!-- DESCRIPTION -->
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “Such a fun and engaging toy for kids.
+                                                    The quality feels premium, and it keeps
+                                                    children active and entertained for hours.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <!-- USER -->
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Daniel Brooks
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- VERIFIED -->
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <!-- CARD 2 -->
+
+
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/image 23.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Creative Playtime
+                                                </h3>
+
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “The tennis toy set is lightweight, colorful, and perfect for indoor
+                                                    and outdoor play. Great for improving coordination
+                                                    while having fun.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Emily Carter
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                                <!-- CARD 3 -->
+                                <div
+                                    class="flex flex-col sm:flex-row shrink-0 w-[calc(100vw-24px)] sm:w-[calc(100vw-32px)] md:w-[calc(100vw-48px)] lg:w-[820px] xl:w-[900px] min-h-[590px] sm:min-h-[520px] md:h-[500px] lg:h-[500px] xl:h-[500px] bg-[#FFF1D7] border border-[#000B8C] rounded-[24px] sm:rounded-[30px] p-[14px] sm:p-5 md:p-6 lg:p-7 xl:p-7.5 gap-[18px] sm:gap-5 md:gap-6 lg:gap-7 xl:gap-7.5">
+
+                                    <!-- IMAGE -->
+
+                                    <div
+                                        class="shrink-0 w-full h-[205px] sm:w-[34%] sm:h-[478px] md:w-[220px] md:h-[444px] lg:w-[220px] lg:h-[444px] xl:w-62.5 xl:h-110 bg-[#000B8C] rounded-[22px] sm:rounded-[30px] pt-[30px] sm:pt-20 md:pt-25 lg:pt-35 px-3.5 flex items-end justify-center overflow-hidden">
+
+                                        <img src="./assets/Untitled design (37) 1.svg" alt="Customer"
+                                            class="w-full h-auto object-contain">
+                                    </div>
+
+
+                                    <!-- CONTENT -->
+
+                                    <div
+                                        class="flex flex-1 min-w-0 flex-col justify-between sm:justify-end gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-17.5">
+
+                                        <div class="flex flex-col gap-5 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12.5">
+
+                                            <!-- REVIEW -->
+
+                                            <div class="flex flex-col gap-2 sm:gap-2.5">
+
+                                                <!-- STARS -->
+
+                                                <div class="flex flex-row gap-0.5">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                    <img src="./assets/Star 11.svg" alt="star">
+
+                                                </div>
+
+
+                                                <!-- TITLE -->
+
+                                                <h3
+                                                    class="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[22px] xl:text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
+                                                    Fun & Active
+                                                </h3>
+
+
+                                                <!-- DESCRIPTION -->
+
+                                                <p
+                                                    class="text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] leading-[1.45] tracking-normal text-[#000000] font-normal">
+                                                    “Such a fun and engaging toy for kids.
+                                                    The quality feels premium, and it keeps
+                                                    children active and entertained for hours.”
+                                                </p>
+
+                                            </div>
+
+
+                                            <!-- USER -->
+
+                                            <div class="flex">
+
+                                                <p
+                                                    class="text-[#000000] text-[15px] sm:text-[16px] md:text-[18px] lg:text-[19px] xl:text-[20px] leading-none tracking-normal font-semibold">
+                                                    — Daniel Brooks
+                                                </p>
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- VERIFIED -->
+
+                                        <div class="flex flex-row justify-start sm:justify-end">
+
+                                            <div
+                                                class="flex flex-row gap-2 bg-[#000B8C] rounded-[30px] py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 lg:px-7 xl:px-7.5 justify-center items-center">
+
+                                                <div class="verified_batch">
+
+                                                    <img src="./assets/mdi_tick-decagram.svg" alt="verified">
+
+                                                </div>
+
+                                                <div class="verified_wrapper">
+
+                                                    <p
+                                                        class="text-[#FFFFFF] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] leading-none tracking-normal font-normal">
+                                                        Verified User
+                                                    </p>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
-        <div class="flex flex-col justify-center gap-17.5">
-            <div class="flex flex-col gap-12.5
-                <div class=" flex flex-col gap-2.5 ">
-                    <div class=" flex flex-row ">
-                        <img src=" ./assets/Star 11.svg" alt="">
-                <img src="./assets/Star 11.svg" alt="">
-                <img src="./assets/Star 11.svg" alt="">
-                <img src="./assets/Star 11.svg" alt="">
-                <img src="./assets/Star 11.svg" alt="">
-            </div>
-            <div>
-                <h3 class="text-[24px] leading-none tracking-normal text-[#000B8C] font-bold">
-                    Fun & Active
-                </h3>
-            </div>
-            <div>
-                <p class="text-[18px] leading-none tracking-normal text-[#000000] font-normal ">
-                    “Such a fun and engaging toy for kids. The quality feels premium, and it
-                    keeps
-                    children active and entertained for
-                    hours.”
-                </p>
-            </div>
-        </div>
-        <div class="flex ">
-            <p class="text-[#000000] text-[20px] leading-[1] tracking-[0] font-semibold">
-                — Daniel Brooks
-            </p>
-        </div>
 
-    </div>
-    <div class="flex  flex-row justify-end">
-        <div
-            class="flex flex-row gap-[10px]  bg-[#000B8C] rounded-[30px] py-[12px] px-[30px] justify-center items-center  ">
-            <div class="verified_batch">
-                <img src="./assets/mdi_tick-decagram.svg" alt="">
-            </div>
-            <div class="verified_wrapper">
-                <p class="text-[#FFFFFF] text-[16px] leading-[1] tracking-[0] font-normal">
-                    Verified
-                    User</p>
-            </div>
+    </section>
 
-        </div>
 
-    </div>
-</div>
-</div>
 
-<!-- card 2 -->
-<div class="flex flex-row  bg-[#FFF1D7] border border-[#000B8C] rounded-[30px] p-[30px] justify-center gap-[30px] ">
-    <div class="bg-[#000B8C] h-auto w-[250px] rounded-[30px] pt-[140px] px-[14px] pl-[14px]">
-        <img src="./assets/Untitled design (37) 1.svg" alt="">
-    </div>
-    <div class="flex flex-col justify-center gap-[70px]">
-        <div class="flex flex-col gap-[50px]">
-            <div class="flex flex-col gap-[10px] ">
-                <div class="flex flex-row ">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                </div>
-                <div>
-                    <h3 class="text-[24px] leading-[1] tracking-[0] text-[#000B8C] font-bold">
-                        Fun & Active
-                    </h3>
-                </div>
-                <div>
-                    <p class="text-[18px] leading-[1] tracking-[0] text-[#000000] font-normal ">
-                        “Such a fun and engaging toy for kids. The quality feels premium, and it
-                        keeps
-                        children active and entertained for
-                        hours.”
-                    </p>
-                </div>
-            </div>
-            <div class="flex ">
-                <p class="text-[#000000] text-[20px] leading-[1] tracking-[0] font-semibold">
-                    — Daniel Brooks
-                </p>
-            </div>
+    <script>
 
-        </div>
-        <div class="flex  flex-row justify-end">
-            <div
-                class="flex flex-row gap-[10px]  bg-[#000B8C] rounded-[30px] py-[12px] px-[30px] justify-center items-center  ">
-                <div class="verified_batch">
-                    <img src="./assets/mdi_tick-decagram.svg" alt="">
-                </div>
-                <div class="verified_wrapper">
-                    <p class="text-[#FFFFFF] text-[16px] leading-[1] tracking-[0] font-normal">
-                        Verified
-                        User</p>
-                </div>
+        const track = document.getElementById("reviews-track");
+        const cards = Array.from(track.children);
 
-            </div>
+        let currentIndex = 0;
 
-        </div>
-    </div>
-</div>
+        // card will be in center 
 
-<!-- card3 -->
-<div class="flex flex-row  bg-[#FFF1D7] border border-[#000B8C] rounded-[30px] p-[30px] justify-center gap-[30px] ">
-    <div class="bg-[#000B8C] h-auto w-[250px] rounded-[30px] pt-[140px] px-[14px] pl-[14px]">
-        <img src="./assets/Untitled design (37) 1.svg" alt="">
-    </div>
-    <div class="flex flex-col justify-center gap-[70px]">
-        <div class="flex flex-col gap-[50px]">
-            <div class="flex flex-col gap-[10px] ">
-                <div class="flex flex-row ">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                    <img src="./assets/Star 11.svg" alt="">
-                </div>
-                <div>
-                    <h3 class="text-[24px] leading-[1] tracking-[0] text-[#000B8C] font-bold">
-                        Fun & Active
-                    </h3>
-                </div>
-                <div>
-                    <p class="text-[18px] leading-[1] tracking-[0] text-[#000000] font-normal ">
-                        “Such a fun and engaging toy for kids. The quality feels premium, and it
-                        keeps
-                        children active and entertained for
-                        hours.”
-                    </p>
-                </div>
-            </div>
-            <div class="flex ">
-                <p class="text-[#000000] text-[20px] leading-[1] tracking-[0] font-semibold">
-                    — Daniel Brooks
-                </p>
-            </div>
+        function slideToCard(index, animate = true) {
 
-        </div>
-        <div class="flex  flex-row justify-end">
-            <div
-                class="flex flex-row gap-[10px]  bg-[#000B8C] rounded-[30px] py-[12px] px-[30px] justify-center items-center  ">
-                <div class="verified_batch">
-                    <img src="./assets/mdi_tick-decagram.svg" alt="">
-                </div>
-                <div class="verified_wrapper">
-                    <p class="text-[#FFFFFF] text-[16px] leading-[1] tracking-[0] font-normal">
-                        Verified
-                        User</p>
-                </div>
+            const viewport = track.parentElement;
 
-            </div>
+            const card = cards[index];
 
-        </div>
-    </div>
-</div>
+            if (!card) return;
 
-</div>
+
+
+            // Card width
+
+            const cardWidth = card.offsetWidth;
+
+
+
+            // Gap between cards
+
+            const styles = window.getComputedStyle(track);
+
+            const gap = parseFloat(styles.columnGap) || 0;
+
+
+
+            // Total movement from one card
+
+            const slideStep = cardWidth + gap;
+
+
+
+            // Viewport width
+
+            const viewportWidth = viewport.offsetWidth;
+
+
+
+            // Space  to keep card center align 
+
+            const centerOffset =
+                (viewportWidth - cardWidth) / 2;
+
+
+
+            // Final position par card aa jaye ga 
+
+            const translateX =
+                centerOffset - (index * slideStep);
+
+
+
+            // Smooth animation if want can use ease-in but vo thoda impulsive hota hai 
+
+            track.style.transition = animate
+                ? "transform 700ms ease-in-out"
+                : "none";
+
+
+            track.style.transform =
+                `translateX(${translateX}px)`;
+        }
+
+
+        //    infinite slider 
+
+        function nextSlide() {
+
+            currentIndex++;
+
+            slideToCard(currentIndex);
+
+
+            /*
+            Last duplicate card ke baad
+            smoothly first card par aa jao
+            */
+
+            if (currentIndex === cards.length - 1) {
+
+                setTimeout(() => {
+
+                    currentIndex = 0;
+
+                    slideToCard(currentIndex, false);
+
+                }, 700);
+            }
+        }
+
+
+        // start slider
+
+        setTimeout(() => {
+
+            slideToCard(0, false);
+
+        }, 100);
+
+
+        /*
+        Har 3 second mein next card
+        */
+
+        setInterval(() => {
+
+            nextSlide();
+
+        }, 3000);
+
+
+
+        //   responsive
+
+
+        let resizeTimer;
+
+        window.addEventListener("resize", () => {
+            clearTimeout(resizeTimer);
+
+            resizeTimer = setTimeout(() => {
+                slideToCard(currentIndex, false);
+            }, 80);
+        });
+
+    </script>
+
+
+</body>
+
+</html>
